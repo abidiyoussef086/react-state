@@ -1,0 +1,15 @@
+.timer-container {
+  text-align: center;
+  padding: 12px;
+  background-color: #e0f2fe;
+  border-radius: 8px;
+  max-width: 400px;
+  margin: 20px auto;
+}
+
+.timer-text {
+  color: #0369a1;
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0;
+}
